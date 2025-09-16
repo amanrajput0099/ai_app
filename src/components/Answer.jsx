@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import Answer from "./answer";
 import { checkHeading, replaceHeadingStarts } from "../helper";
 import SyntaxHighlighter from "react-syntax-highlighter";
 import {dark} from 'react-syntax-highlighter/dist/esm/styles/prism';
