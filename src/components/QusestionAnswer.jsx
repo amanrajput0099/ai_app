@@ -1,4 +1,4 @@
-import Answer from './answer';
+import Answer from './Temp.jsx';
 
 
 const QuestionAnswer=({item,index})=>{
